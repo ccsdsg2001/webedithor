@@ -8,6 +8,7 @@ import { CliError } from './errors.js';
 export function loadPage(file) {
   let texto;
   try { texto = readFileSync(file, 'utf8'); } catch (e) { throw new CliError(`cannot read "${file}": ${e.code === 'ENOENT' ? 'file not found' : e.message}`); }
+  texto = texto.replace(/^\uFEFF/, ''); // algunos editores guardan UTF-8 con BOM
   let raw;
   try { raw = JSON.parse(texto); } catch (e) { throw new CliError(`"${file}" is not valid JSON: ${e.message}`); }
   const informe = {};

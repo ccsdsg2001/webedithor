@@ -30,6 +30,7 @@ Format reference: docs/referencia-json.md in the repository.`,
     if (!archivo) throw new CliError('missing <page.json>. Usage: webedithor check <page.json>', 2);
     let texto, datos;
     try { texto = readFileSync(archivo, 'utf8'); } catch (e) { throw new CliError(`cannot read "${archivo}": ${e.code === 'ENOENT' ? 'file not found' : e.message}`); }
+    texto = texto.replace(/^\uFEFF/, ''); // algunos editores guardan UTF-8 con BOM
     try { datos = JSON.parse(texto); } catch (e) {
       if (values.json) { console.log(JSON.stringify({ file: archivo, ok: false, errores: [{ donde: '', ruta: '', mensaje: `JSON inválido: ${e.message}` }], avisos: [] }, null, 2)); return 1; }
       throw new CliError(`"${archivo}" is not valid JSON: ${e.message}`);

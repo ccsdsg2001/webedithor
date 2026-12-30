@@ -349,3 +349,50 @@ test('check: dice qué se descartaría, dónde y qué vale; códigos de salida',
     assert.equal(run(['check']).status, 2, 'sin archivo: uso incorrecto');
   } finally { limpiar(d); }
 });
+
+test('acepta un BOM UTF-8 al inicio del JSON en check, audit, export y publish', () => {
+  const d = carpeta();
+  try {
+    const ejemplo = fileURLToPath(new URL('../../docs/ejemplo-pagina.json', import.meta.url));
+    const texto = readFileSync(ejemplo, 'utf8');
+    const limpio = join(d, 'limpio.json');
+    const conBom = join(d, 'bom.json');
+    writeFileSync(limpio, texto);
+    writeFileSync(conBom, '\uFEFF' + texto);
+
+    const estricto = run(['check', conBom, '--strict']);
+    assert.equal(estricto.status, 0, estricto.stdout + estricto.stderr);
+
+    const auditLimpio = JSON.parse(run(['audit', limpio, '--json']).stdout);
+    const auditBom = JSON.parse(run(['audit', conBom, '--json']).stdout);
+    assert.deepEqual(auditBom.summary, auditLimpio.summary);
+    assert.deepEqual(auditBom.findings, auditLimpio.findings);
+
+    const htmlLimpio = join(d, 'limpio.html');
+    const htmlBom = join(d, 'bom.html');
+    assert.equal(run(['export', limpio, '-o', htmlLimpio]).status, 0);
+    assert.equal(run(['export', conBom, '-o', htmlBom]).status, 0);
+    assert.equal(readFileSync(htmlBom, 'utf8'), readFileSync(htmlLimpio, 'utf8'));
+
+    const sitioLimpio = join(d, 'sitio-limpio');
+    const sitioBom = join(d, 'sitio-bom');
+    assert.equal(run(['publish', limpio, '--to', 'static', '--out', sitioLimpio]).status, 0);
+    assert.equal(run(['publish', conBom, '--to', 'static', '--out', sitioBom]).status, 0);
+    assert.equal(readFileSync(join(sitioBom, 'index.html'), 'utf8'), readFileSync(join(sitioLimpio, 'index.html'), 'utf8'));
+
+    // JSON inválido sigue fallando, con y sin BOM; check --json sigue dando un informe parseable.
+    const roto = join(d, 'roto.json');
+    for (const prefijo of ['', '\uFEFF']) {
+      writeFileSync(roto, prefijo + '{ esto no es json');
+      assert.equal(run(['check', roto]).status, 1);
+      const informe = run(['check', roto, '--json']);
+      assert.equal(informe.status, 1);
+      const json = JSON.parse(informe.stdout);
+      assert.equal(json.ok, false);
+      assert.ok(json.errores.length >= 1);
+      assert.equal(run(['audit', roto, '--json']).status, 1);
+      assert.equal(run(['export', roto, '-o', join(d, 'x.html')]).status, 1);
+      assert.equal(run(['publish', roto, '--out', join(d, 'x')]).status, 1);
+    }
+  } finally { limpiar(d); }
+});
