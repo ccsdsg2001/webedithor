@@ -18,11 +18,9 @@
 </p>
 
 > [!IMPORTANT]
-> **Open design challenge**
+> **Made with WebEdiThor** — Share your creations and get a chance to be featured on the official website. [Show your work →](https://github.com/m3nt41/webedithor/discussions/11)
 >
-> What would the next WebEdiThor homepage look like if you designed it? Build your version in WebEdiThor.
->
-> [Join the challenge →](https://github.com/m3nt41/webedithor/discussions/12)
+> **Open design challenge** — Reimagine the WebEdiThor homepage. [Join the challenge →](https://github.com/m3nt41/webedithor/discussions/12)
 
 ![The VOLT landing page in WebEdiThor, with the headline selected on the canvas, layers on the left and typography controls on the right](docs/assets/editor-volt.jpg)
 

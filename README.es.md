@@ -18,11 +18,9 @@
 </p>
 
 > [!IMPORTANT]
-> **Reto abierto de diseño**
+> **Hecho con WebEdiThor** — Tu proyecto podría aparecer en el sitio oficial. [Compartí tu trabajo →](https://github.com/m3nt41/webedithor/discussions/11)
 >
-> ¿Cómo sería la próxima página de inicio de WebEdiThor si la diseñaras vos? Creá tu versión con el editor.
->
-> [Sumate al reto →](https://github.com/m3nt41/webedithor/discussions/12)
+> **Reto abierto de diseño** — Reinventá la página de inicio de WebEdiThor. [Sumate al reto →](https://github.com/m3nt41/webedithor/discussions/12)
 
 ![La portada de VOLT en WebEdiThor con el título seleccionado en el lienzo, las capas a la izquierda y los controles de tipografía a la derecha](docs/assets/editor-volt.jpg)
 
