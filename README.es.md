@@ -60,6 +60,8 @@ La vista previa, el botón de exportación y la CLI usan el mismo generador de H
 
 ## Comunidad
 
+¿Creaste algo con WebEdiThor? [Compartí tu proyecto](https://github.com/m3nt41/webedithor/discussions/11) y contanos si te gustaría que aparezca en el sitio web. Si te animás a un reto de diseño, [reinventá la página de inicio de WebEdiThor](https://github.com/m3nt41/webedithor/discussions/12) con el editor.
+
 Explorá el [catálogo de funciones](https://webedithor.m3nt41.com/funciones) y elegí **Proponer una mejora** en la ficha que te interese. Si tenés otra idea, podés [consultar las propuestas existentes](https://github.com/m3nt41/webedithor/issues?q=is%3Aissue%20label%3Aenhancement) o [proponer una función](https://github.com/m3nt41/webedithor/issues/new?template=feature_request.yml&kind=New%20feature).
 
 Podés [reportar un error](https://github.com/m3nt41/webedithor/issues/new?template=bug_report.yml) o compartir una idea en español o en inglés.
