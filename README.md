@@ -17,6 +17,13 @@
   <a href="README.es.md">Español</a>
 </p>
 
+> [!IMPORTANT]
+> **Open design challenge**
+>
+> What would the next WebEdiThor homepage look like if you designed it? Build your version in WebEdiThor.
+>
+> [Join the challenge →](https://github.com/m3nt41/webedithor/discussions/12)
+
 ![The VOLT landing page in WebEdiThor, with the headline selected on the canvas, layers on the left and typography controls on the right](docs/assets/editor-volt.jpg)
 
 WebEdiThor runs in a desktop browser without an account. Start with a template or a blank page, arrange sections and add motion. Switch to the mobile layout to adjust spacing and typography for smaller screens.

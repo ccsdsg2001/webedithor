@@ -17,6 +17,13 @@
   <a href="README.md">English</a>
 </p>
 
+> [!IMPORTANT]
+> **Reto abierto de diseño**
+>
+> ¿Cómo sería la próxima página de inicio de WebEdiThor si la diseñaras vos? Creá tu versión con el editor.
+>
+> [Sumate al reto →](https://github.com/m3nt41/webedithor/discussions/12)
+
 ![La portada de VOLT en WebEdiThor con el título seleccionado en el lienzo, las capas a la izquierda y los controles de tipografía a la derecha](docs/assets/editor-volt.jpg)
 
 WebEdiThor funciona en el navegador de tu computadora sin necesidad de crear una cuenta. Empezá con una plantilla o una página en blanco, organizá las secciones y añadí animaciones. Cambiá a la vista móvil para ajustar los espacios y la tipografía en pantallas pequeñas.
