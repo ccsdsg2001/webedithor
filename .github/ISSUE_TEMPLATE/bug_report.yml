@@ -68,4 +68,4 @@ body:
     id: json
     attributes:
       label: Page JSON or screenshot (optional)
-      description: Use "Guardar JSON" and attach the file, or paste a minimal example. Please remove anything private.
+      description: Use "Save JSON" and attach the file, or paste a minimal example. Please remove anything private.
