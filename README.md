@@ -60,6 +60,8 @@ Preview, the export button and the CLI share one HTML generator. It embeds style
 
 ## Community
 
+Built something with WebEdiThor? [Share your project](https://github.com/m3nt41/webedithor/discussions/11) and let us know if you’d like it featured on the website. For a design challenge, [reimagine the WebEdiThor homepage](https://github.com/m3nt41/webedithor/discussions/12) in the editor.
+
 Explore the [feature catalog](https://webedithor.m3nt41.com/features) and choose **Suggest an improvement** on any feature. For a new idea, [browse existing requests](https://github.com/m3nt41/webedithor/issues?q=is%3Aissue%20label%3Aenhancement) or [suggest a feature](https://github.com/m3nt41/webedithor/issues/new?template=feature_request.yml&kind=New%20feature).
 
 [Report a bug](https://github.com/m3nt41/webedithor/issues/new?template=bug_report.yml) or share an idea in English or Spanish.
